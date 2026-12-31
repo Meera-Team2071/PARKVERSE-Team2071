@@ -8,6 +8,10 @@ A driver sees one available parking space. What happens if another car gets ther
 
 Our Arduino Uno classroom model starts with **one parking space and one gate**. It checks whether the space is free, detects a car at the entrance, sets the red or green light and controls a small servo.
 
+| Parking entrance concept | Arduino model layout |
+| :---: | :---: |
+| [![A car passes the raised gate while the sign shows a free space](media/parking-entrance.webp)](media/parking-entrance.webp) | [![Illustration of the Arduino, model car, sensors, LEDs and servo gate](media/arduino-model.webp)](media/arduino-model.webp) |
+
 ## Choose a sketch
 
 | Sketch | What it does |
@@ -16,6 +20,14 @@ Our Arduino Uno classroom model starts with **one parking space and one gate**. 
 | [OneBay.ino](sketches/OneBay/OneBay.ino) | Reviewed version for the demo. It uses the same pins, shows missing readings and checks that the entrance stays clear. |
 
 Copy **one** sketch into the Arduino editor. Both use the standard Servo library.
+
+## Original code screenshots
+
+Select an image to view it at full size. All three come from [the team's original sketch](sketches/TeamOriginal/TeamOriginal.ino).
+
+| 1. Pins and setup | 2. Gate and lights | 3. Status and main loop |
+| :---: | :---: | :---: |
+| [![Pin assignments, settings and sensor setup](media/code/01-setup.webp)](media/code/01-setup.webp) | [![Distance calculation, gate movement and LED control](media/code/02-gate-and-lights.webp)](media/code/02-gate-and-lights.webp) | [![Serial output and the conditions for opening and closing the gate](media/code/03-status-and-loop.webp)](media/code/03-status-and-loop.webp) |
 
 ## How it works
 
