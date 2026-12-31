@@ -1,5 +1,6 @@
-# PARKVERSE
-**Team 2071 · Tech Tamayuz Internship**  
+# Team 2071
+
+**PARKVERSE · Tech Tamayuz Internship**  
 *Predict. Navigate. Park Smarter.*
 
 **[Open the PARKVERSE project in Canva](https://canva.link/ds2wmby1ahtpucf)**
