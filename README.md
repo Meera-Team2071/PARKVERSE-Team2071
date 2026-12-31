@@ -2,6 +2,8 @@
 **Team 2071 · Tech Tamayuz Internship**  
 *Predict. Navigate. Park Smarter.*
 
+**[Open the PARKVERSE project in Canva](https://canva.link/ds2wmby1ahtpucf)**
+
 A driver sees one available parking space. What happens if another car gets there first? PARKVERSE explores how to guide drivers before they reach a busy entrance.
 
 Our Arduino Uno classroom model starts with **one parking space and one gate**. It checks whether the space is free, detects a car at the entrance, sets the red or green light and controls a small servo.
